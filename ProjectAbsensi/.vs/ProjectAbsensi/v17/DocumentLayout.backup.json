@@ -1,0 +1,528 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|c:\\users\\hp\\documents\\semester 4\\visprog\\project absensi karyawan 2\\projectabsensi\\projectabsensi\\windowsformsapp1\\dbclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dbclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\report.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\report.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\reportlaporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\reportlaporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\reportlaporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\reportlaporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\dashboardadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dashboardadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\laporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\laporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\absensi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\absensi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\manajemenpengguna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\manajemenpengguna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\loginkaryawan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\loginkaryawan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\loginadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\loginadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\loginadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\loginadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\absensi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\absensi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\manajemenpengguna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\manajemenpengguna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\laporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\laporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\loginkaryawan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\loginkaryawan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\dataset1.xsc||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dataset1.xsc||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\loginadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\loginadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\absensi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\absensi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\dashboardadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dashboardadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\absensidataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\absensidataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\loadinganimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\loadinganimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\absensidataset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\absensidataset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\loadinganimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\loadinganimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\manajemenpengguna.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\manajemenpengguna.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\dashboardadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dashboardadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\dataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\windowsformsapp1\\dataset1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5583401-6776-4E99-8BE1-F5F26924B9DB}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\dataset1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Form1.cs [Design]*",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T06:51:48.795Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Form1.cs*",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T07:04:05.095Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginAdmin.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LoginAdmin.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginAdmin.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\LoginAdmin.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwFYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T08:07:25.083Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginAdmin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginAdmin.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LoginAdmin.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginAdmin.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\LoginAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T08:07:14.841Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginKaryawan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginKaryawan.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LoginKaryawan.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginKaryawan.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\LoginKaryawan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T08:33:29.552Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginKaryawan.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginKaryawan.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LoginKaryawan.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginKaryawan.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\LoginKaryawan.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAcwGcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T08:36:20.008Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoadingAnimation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoadingAnimation.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LoadingAnimation.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoadingAnimation.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\LoadingAnimation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T04:58:05.508Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DashboardAdmin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DashboardAdmin.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\DashboardAdmin.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DashboardAdmin.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\DashboardAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T05:03:05.151Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ManajemenPengguna.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ManajemenPengguna.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ManajemenPengguna.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ManajemenPengguna.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\ManajemenPengguna.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T16:54:53.586Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManajemenPengguna.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ManajemenPengguna.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ManajemenPengguna.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ManajemenPengguna.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\ManajemenPengguna.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAuwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T16:56:48.572Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Absensi.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Absensi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Absensi.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Absensi.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Absensi.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAuwLgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T17:00:14.03Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Absensi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Absensi.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Absensi.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Absensi.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\Absensi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T16:58:46.808Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Laporan.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Laporan.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Laporan.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Laporan.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Laporan.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAIwHEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T17:13:18.418Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DashboardAdmin.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\DashboardAdmin.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DashboardAdmin.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\DashboardAdmin.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAiwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:59:36.993Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Employee.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Employee.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Employee.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T11:09:52.155Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DBClient.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DBClient.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\DBClient.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DBClient.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\DBClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T11:00:59.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Laporan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Laporan.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Laporan.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Laporan.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\Laporan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T17:12:40.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportLaporan.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ReportLaporan.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ReportLaporan.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ReportLaporan.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\ReportLaporan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T18:24:07.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AbsensiDataset.xsd",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\AbsensiDataset.xsd",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\AbsensiDataset.xsd",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\AbsensiDataset.xsd",
+              "RelativeToolTip": "WindowsFormsApp1\\AbsensiDataset.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-05-16T08:35:09.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Report.rpt",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Report.rpt",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Report.rpt",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Report.rpt*",
+              "RelativeToolTip": "WindowsFormsApp1\\Report.rpt*",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAASDSURBVEhLtVVNTBx1FP/N98eyM/uBsLRACU0k0BYWsXw1xhAPHjQqpmptm/TQ2IMnDQcTTzXGmp5MqpFqNGkPjdWoSSvGxlStAYvaAlVLe1iIfC/QAmXZXZbdmR3fzE5QYKFe\u002Bpt5M29m3tf/vf97gwcKy7IYl11FadmOyt176hvdxy2RtbLZWzf/6psY/3vYfXV/tO8/eDR6J5ZdiCXvS5Mz94yPz14YUD0Fuqu\u002BAax7XwOPIkIvkPOS5pHh9UjwqhLxEhuuC9d98c3VOUEUZVd9DfI62AyUUtiHcxLPciwCfgWhQp398NOvrm8vrXjYFV3F/3ZgZcmqw5ALIvuRZRj4NBWF/gI01NdVHz9x6rwgiFJOMIf7OiBbyJK1LIXt3B2iJyIbHkWARqkrDBQwDQ314a8vXYs7H1xs6sA27JB7OKcd/eo3C4ZhIraUQsYwIPIcykM\u002BMAzD5SzksIWDXCrs1FgUrJ0SmwaTt9A50YmEkQTDslAVCYosQCby0kpYdu3OZ2V9e7GslWiSN8S77xzk8mwT8W5aFo1FXEx8Sw4\u002Bwsmhk4inl2DSezttdspsnfXgT3zSfeaP4aWRkemle8PdpyOekkdqDNPOuLsKip6umDXuoj/Th218CVTI\u002BGDifSTMJF4v70BQDJKsLbcR3KGXX5x8oqE43FoTOKKUNLcNxUJNv/wZFZPLKwgFyJTEUuQx9KZ/g8LJCHB\u002B9Mz2YHplGoOJm0gay2jW9oGzWAgCj5HJOZw70/mWax9cdW3rTCJl9prpxOWm6oJAVZlWGZnl5B8G7uK7q2OYTcyhr6gLFmMgyAfhZT34OXoFE7EJmBkTAwv9yBoWmv2tkEQeo\u002BsddP940TCNTFxU9el4Cj0BDyO1VOutgqhgfIHH4NQMhlM9GBP6McwM4zZzG4PXBjF3Yw7WUBbKqIxdehgNRXvhoe4em5pf48DZRd93fYZT73ak3nnz6FRqxYiUF6t4sk7CvhoNIlOO5d\u002BfQjQiYyQzgiEjgoXoPDCehTAl4KWyI3gm9AKWl9N5i7y6TZdiC5ieHLU\u002BP/ueqVN3FtEIqK9gEdQUiGwl2Ov7Yc0Wg6EBbKUsCGkB7eEDeL7xIHSvBkkS7B5wrf2LvH3A04xRabllhTwtmwMrqBDMKqQvt8OIBqFaKg41HsPhx16BX9Ph99FKRSHvLsrrwI6Eo4aRRBaaTPuU5cEpPoiJOjAXDuPV8Bt47tEDZNwHn88LUbCNU/R5PGzayXbzxCkV0UVS5UUoHgVFRTpqy6rxeEUbzR4/fLptXKQ5RfJO72xRg//CLtZyykBvxEDcVODXPdgZklFVquDZJorar1HkOqWFjJNsbhjaio76GmxwYEeRpv3ddWMFv04EULHtIbRUKairoKI2sNgZzNJg46lOXK7LbbI73iTK42C17Mdee5vZU9\u002BqFu7YdTzLKR1pUwD9uFBApPJpaOIKAl7OmZpUJFdrI/oHx/B0W\u002B1q4OsctCj089hLE3E3Fdr5RnyGUpBKrWTSX547bS3M33Hkt0L3T5fOu\u002ByDBvAPpv4NXXCfjRcAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-05-16T09:01:01.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AbsensiDataset.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\AbsensiDataset.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\AbsensiDataset.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\AbsensiDataset.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\AbsensiDataset.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T08:35:48.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportLaporan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ReportLaporan.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ReportLaporan.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ReportLaporan.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp1\\ReportLaporan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T18:17:46.585Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoadingAnimation.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoadingAnimation.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LoadingAnimation.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoadingAnimation.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\LoadingAnimation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T05:00:22.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Absensi.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Absensi.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Absensi.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\Absensi.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Absensi.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T16:26:21.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ManajemenPengguna.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ManajemenPengguna.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ManajemenPengguna.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\ManajemenPengguna.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\ManajemenPengguna.Designer.cs",
+              "ViewState": "AgIAAOIBAAAAAAAAAAApwPQBAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:51:31.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DashboardAdmin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DashboardAdmin.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\DashboardAdmin.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DashboardAdmin.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\DashboardAdmin.Designer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwHUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T04:40:06.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginAdmin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginAdmin.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\LoginAdmin.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\LoginAdmin.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\LoginAdmin.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T02:37:35.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DataSet1.xsc",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DataSet1.xsc",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\DataSet1.xsc",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DataSet1.xsc",
+              "RelativeToolTip": "WindowsFormsApp1\\DataSet1.xsc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001612|",
+              "WhenOpened": "2025-05-12T13:53:34.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DataSet1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DataSet1.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\DataSet1.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DataSet1.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\DataSet1.Designer.cs",
+              "ViewState": "AgIAAEkJAAAAAAAAAAAiwF0JAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T13:52:08.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DataSet1.xsd",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DataSet1.xsd",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\DataSet1.xsd",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\DataSet1.xsd",
+              "RelativeToolTip": "WindowsFormsApp1\\DataSet1.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-05-12T10:42:35.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\App.config",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\App.config",
+              "ToolTip": "C:\\Users\\HP\\Documents\\SEMESTER 4\\VISPROG\\PROJECT ABSENSI KARYAWAN 2\\ProjectAbsensi\\ProjectAbsensi\\WindowsFormsApp1\\App.config",
+              "RelativeToolTip": "WindowsFormsApp1\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-12T10:29:36.757Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
